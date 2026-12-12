@@ -11,6 +11,20 @@ diskon per item & diskon transaksi (maks 30%), PPN 11% setelah diskon,
 pembayaran tunai/kartu/QRIS, nomor struk unik, retur maksimal 7 hari,
 shift kasir dengan rekonsiliasi selisih kas, dashboard KPI, dan audit log.
 
+## Screenshot
+
+**Halaman login**
+
+![Halaman login](docs/screenshots/login.png)
+
+**Dashboard KPI penjualan dan stok menipis**
+
+![Dashboard KPI penjualan dan stok menipis](docs/screenshots/dashboard.png)
+
+**Kasir (POS) dengan keranjang belanja**
+
+![Kasir (POS) dengan keranjang belanja](docs/screenshots/kasir-pos.png)
+
 ## Cara Menjalankan
 
 Tanpa instal apa pun — cukup Python 3.12:
